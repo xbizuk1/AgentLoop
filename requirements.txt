@@ -1,0 +1,8 @@
+# Core framework has ZERO required runtime dependencies — it runs on the
+# Python standard library alone.
+
+# --- Development / testing ---
+pytest>=7.0
+
+# --- Optional: real LLM provider (uncomment to use OpenAILLM) ---
+# openai>=1.0
